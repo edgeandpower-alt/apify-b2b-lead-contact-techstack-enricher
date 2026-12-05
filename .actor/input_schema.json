@@ -1,0 +1,19 @@
+{
+  "title": "B2B Domain Lead & Tech-Stack Enricher Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Company Website URLs",
+      "type": "array",
+      "description": "List of B2B company homepage URLs to enrich with emails, socials, and tech stack.",
+      "editor": "stringList",
+      "prefill": [
+        "https://edgeandpower-alt.github.io/smart-calc-hub/"
+      ]
+    }
+  },
+  "required": [
+    "startUrls"
+  ]
+}

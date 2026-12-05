@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "B2B Enriched Company Leads Dataset",
+  "description": "Enrich any list of company domains with public contact emails, LinkedIn/X/GitHub social profiles, key contact/pricing/careers links, and detected CMS/payment/analytics tech stack.",
+  "type": "object",
+  "properties": {
+    "resultsDataset": {
+      "type": "string",
+      "title": "Extracted Structured Dataset",
+      "description": "Structured JSON/CSV dataset produced by this Actor run.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

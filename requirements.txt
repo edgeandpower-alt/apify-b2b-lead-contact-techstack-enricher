@@ -1,0 +1,4 @@
+apify>=2.2.0
+apify-shared>=1.2.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0

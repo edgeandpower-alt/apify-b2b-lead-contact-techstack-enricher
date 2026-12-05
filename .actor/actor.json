@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-lead-email-techstack-enricher",
+  "title": "B2B Website Lead, Email, Social & Tech Stack Enricher",
+  "description": "Enrich any list of company domains with public contact emails, LinkedIn/X/GitHub social profiles, key contact/pricing/careers links, and detected CMS/payment/analytics tech stack.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile"
+}
